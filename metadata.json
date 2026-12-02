@@ -1,0 +1,6 @@
+{
+  "name": "Craftify",
+  "description": "Craftify — Minecraft Texture Studio. Customize original Minecraft Bedrock Edition vanilla textures with AI or manual pixel editing, live 2D/3D previews, and .mcpack export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
